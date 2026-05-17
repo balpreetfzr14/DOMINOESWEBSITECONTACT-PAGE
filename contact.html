@@ -1,0 +1,95 @@
+<html>
+    <head>
+        <title>
+Domino's Pizza
+        </title>
+        <style>
+            .topnav{
+                overflow:  hidden;
+               background-color: rgb(37, 37, 37);
+            }
+            .topnav a{
+                float: left;
+                color: white;
+                padding: 8px;
+                text-align: center;
+            
+                font-size: 15px;
+                
+            }
+            .topnav a:hover{
+                
+                color:red;
+            }
+            .topnav a.active{
+                
+                color: blue;
+            }
+                body{
+                font-family: Arial, sans-serif;
+                background-color: lightslategray;
+                padding: 50px;
+            }
+            h2 {
+                text-align: center;
+            }
+            input,textarea{
+                width: 70%;
+                padding: 8px;
+                margin: 5px 0;
+                border: 1px solid #ccc;
+                border-radius: 4px;
+                box-sizing: border-box;
+            }
+            .buttons{
+                width: 25%;
+                background: #0537eb;
+                color: white;
+                padding: 10px;
+                border: none;
+                border-radius: 4px;
+                cursor: pointer;
+                font-size: 22px;
+            }
+            .buttons:hover{
+                background-color: #f30202;
+            }
+            label{
+                background-color: rgb(29, 0, 252);
+                padding: 5px;
+                width: 25%;
+                border-radius: 4px;
+                
+                margin-top: 10px;
+                color: white;
+                font-size: 18px;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="topnav">
+            <a  href="index.html">Home</a>
+            <a href="menu.html">Menu</a>
+            <a href="foodgallery.html">Food Gallery</a>
+              <a class="active" href="contact.html">Contact</a>
+            <a href="about.html">About</a>
+        </div>
+           <h2>Contact Me</h2>
+        <center>
+            <form action="mailto:balpreetfzr14@gmail.com">
+                <label for="">Name:</label>
+                <input type="text"> <br><br>
+                <label for=""> Email:</label>
+                <input type="email"> <br> <br>
+                <label for="">message</label>
+                <textarea rows="3" cols="40"></textarea>
+                <br><br><br><br><br><br><br>
+                    <input  class="buttons" type="submit" value="submit">
+                    <input type="reset" class="buttons" value="reset">
+
+            </form>
+            <p>Email: balpreetfzr14@gmail.com</p>
+            <p>Phone: 040-123-4567</p>
+        </center>
+    </body>
+</html>
